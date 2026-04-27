@@ -24,7 +24,6 @@ A simple and responsive task management web application built using HTML, CSS, a
 
 ## 🎯 Future Improvements
 - Edit tasks feature
-- Dark/Light mode
 - Task deadlines
 
 ## 👨‍💻 Author
